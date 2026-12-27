@@ -1,5 +1,7 @@
 # Paper Relay
 
+[Try Paper Relay · 在线体验](https://loaff123.github.io/paper-relay/)
+
 When a reviewer leaves, the only suitable replacement may already have a full workload. In the six-paper example, R2 takes P01, R3 takes P02 and R4 takes P03. The last seat becomes reachable through two moves. Direct replacement leaves it empty.
 
 Run the offline example with Node.js 22.12+ from this directory. There are no runtime dependencies.

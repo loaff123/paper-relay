@@ -1,0 +1,44 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "seed": 781230,
+  "absent": 36,
+  "locked": 75,
+  "peakMiB": 237.49609375,
+  "rows": {
+    "direct": {
+      "filled": 1200,
+      "moves": 0,
+      "score": 64002,
+      "coldMs": 29.7,
+      "warmMs": [
+        5.3,
+        8.7,
+        9.6
+      ]
+    },
+    "repair": {
+      "filled": 1200,
+      "moves": 0,
+      "score": 64133,
+      "coldMs": 1037.8,
+      "warmMs": [
+        420.6,
+        364.2,
+        410
+      ]
+    },
+    "quality": {
+      "filled": 1200,
+      "moves": 886,
+      "score": 105340,
+      "coldMs": 431,
+      "warmMs": [
+        280.9,
+        279.7,
+        273.3
+      ]
+    }
+  }
+}

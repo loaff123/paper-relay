@@ -1,0 +1,401 @@
+{
+  "dataset": "PrefLib 00037-00000001, bids only. All panels and withdrawals simulated.",
+  "sha256": "bd62012300305b2a474590753d7357f8f9acde26152c87a091cad1c1bbd14ca0",
+  "categories": [
+    1257,
+    2981,
+    113396,
+    4936
+  ],
+  "seed": 91625,
+  "all": {
+    "papers": 613,
+    "slots": 1226,
+    "initial": {
+      "filled": 1125,
+      "moves": 0,
+      "score": 90800
+    },
+    "trials": [
+      {
+        "quality": {
+          "filled": 1116,
+          "moves": 47,
+          "score": 89250
+        },
+        "forced": 55,
+        "direct": {
+          "filled": 1098,
+          "moves": 0,
+          "score": 88250
+        },
+        "repair": {
+          "filled": 1116,
+          "moves": 19,
+          "score": 88550
+        },
+        "scoreOnly": {
+          "filled": 1116,
+          "moves": 76,
+          "score": 89250
+        }
+      },
+      {
+        "quality": {
+          "filled": 1115,
+          "moves": 71,
+          "score": 88550
+        },
+        "forced": 55,
+        "direct": {
+          "filled": 1085,
+          "moves": 0,
+          "score": 87600
+        },
+        "repair": {
+          "filled": 1115,
+          "moves": 42,
+          "score": 87800
+        },
+        "scoreOnly": {
+          "filled": 1115,
+          "moves": 97,
+          "score": 88550
+        }
+      },
+      {
+        "quality": {
+          "filled": 1114,
+          "moves": 78,
+          "score": 88350
+        },
+        "forced": 61,
+        "direct": {
+          "filled": 1085,
+          "moves": 0,
+          "score": 87250
+        },
+        "repair": {
+          "filled": 1114,
+          "moves": 41,
+          "score": 87700
+        },
+        "scoreOnly": {
+          "filled": 1114,
+          "moves": 102,
+          "score": 88350
+        }
+      },
+      {
+        "quality": {
+          "filled": 1119,
+          "moves": 65,
+          "score": 89600
+        },
+        "forced": 43,
+        "direct": {
+          "filled": 1095,
+          "moves": 0,
+          "score": 88500
+        },
+        "repair": {
+          "filled": 1119,
+          "moves": 31,
+          "score": 88850
+        },
+        "scoreOnly": {
+          "filled": 1119,
+          "moves": 89,
+          "score": 89600
+        }
+      },
+      {
+        "quality": {
+          "filled": 1118,
+          "moves": 45,
+          "score": 89200
+        },
+        "forced": 58,
+        "direct": {
+          "filled": 1103,
+          "moves": 0,
+          "score": 88400
+        },
+        "repair": {
+          "filled": 1118,
+          "moves": 17,
+          "score": 88550
+        },
+        "scoreOnly": {
+          "filled": 1118,
+          "moves": 75,
+          "score": 89200
+        }
+      },
+      {
+        "quality": {
+          "filled": 1118,
+          "moves": 57,
+          "score": 88650
+        },
+        "forced": 53,
+        "direct": {
+          "filled": 1091,
+          "moves": 0,
+          "score": 87350
+        },
+        "repair": {
+          "filled": 1118,
+          "moves": 30,
+          "score": 88000
+        },
+        "scoreOnly": {
+          "filled": 1118,
+          "moves": 94,
+          "score": 88650
+        }
+      },
+      {
+        "quality": {
+          "filled": 1122,
+          "moves": 46,
+          "score": 89650
+        },
+        "forced": 54,
+        "direct": {
+          "filled": 1103,
+          "moves": 0,
+          "score": 88650
+        },
+        "repair": {
+          "filled": 1122,
+          "moves": 19,
+          "score": 89000
+        },
+        "scoreOnly": {
+          "filled": 1122,
+          "moves": 81,
+          "score": 89650
+        }
+      },
+      {
+        "quality": {
+          "filled": 1116,
+          "moves": 48,
+          "score": 89050
+        },
+        "forced": 48,
+        "direct": {
+          "filled": 1091,
+          "moves": 0,
+          "score": 88100
+        },
+        "repair": {
+          "filled": 1116,
+          "moves": 27,
+          "score": 88400
+        },
+        "scoreOnly": {
+          "filled": 1116,
+          "moves": 84,
+          "score": 89050
+        }
+      }
+    ]
+  },
+  "threeOrMore": {
+    "papers": 488,
+    "slots": 976,
+    "initial": {
+      "filled": 976,
+      "moves": 0,
+      "score": 84350
+    },
+    "trials": [
+      {
+        "quality": {
+          "filled": 975,
+          "moves": 20,
+          "score": 83300
+        },
+        "forced": 48,
+        "direct": {
+          "filled": 965,
+          "moves": 0,
+          "score": 82700
+        },
+        "repair": {
+          "filled": 975,
+          "moves": 10,
+          "score": 83000
+        },
+        "scoreOnly": {
+          "filled": 975,
+          "moves": 46,
+          "score": 83300
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 32,
+          "score": 82500
+        },
+        "forced": 46,
+        "direct": {
+          "filled": 952,
+          "moves": 0,
+          "score": 81800
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 27,
+          "score": 82300
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 52,
+          "score": 82500
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 20,
+          "score": 82850
+        },
+        "forced": 51,
+        "direct": {
+          "filled": 961,
+          "moves": 0,
+          "score": 82250
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 15,
+          "score": 82650
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 36,
+          "score": 82850
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 11,
+          "score": 83650
+        },
+        "forced": 33,
+        "direct": {
+          "filled": 967,
+          "moves": 0,
+          "score": 83150
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 9,
+          "score": 83550
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 37,
+          "score": 83650
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 20,
+          "score": 83350
+        },
+        "forced": 57,
+        "direct": {
+          "filled": 966,
+          "moves": 0,
+          "score": 82750
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 10,
+          "score": 83000
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 31,
+          "score": 83350
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 23,
+          "score": 82950
+        },
+        "forced": 46,
+        "direct": {
+          "filled": 960,
+          "moves": 0,
+          "score": 82000
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 16,
+          "score": 82750
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 48,
+          "score": 82950
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 16,
+          "score": 83650
+        },
+        "forced": 47,
+        "direct": {
+          "filled": 971,
+          "moves": 0,
+          "score": 83150
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 5,
+          "score": 83300
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 39,
+          "score": 83650
+        }
+      },
+      {
+        "quality": {
+          "filled": 976,
+          "moves": 20,
+          "score": 83600
+        },
+        "forced": 29,
+        "direct": {
+          "filled": 964,
+          "moves": 0,
+          "score": 83000
+        },
+        "repair": {
+          "filled": 976,
+          "moves": 13,
+          "score": 83400
+        },
+        "scoreOnly": {
+          "filled": 976,
+          "moves": 33,
+          "score": 83600
+        }
+      }
+    ]
+  }
+}

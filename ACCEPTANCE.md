@@ -1,0 +1,6 @@
+# Acceptance gates
+
+1. Repair a valid original panel plan under a set of unavailable reviewers. Preserve locked reviews including completed work by a departing reviewer. Enforce demand ceilings, eligibility, distinct affiliations per paper and reviewer caps. Maximise filled slots, then minimise moves of surviving reviewers, then maximise summed scores. Provide exact shortage and cost checks. Bad input must fail.
+2. Compare identical inputs against direct greedy replacement and a score-first global refill. Include a cascade, a true shortage, a score trade-off and a case with no improvement. Run a reproducible public conference bid experiment with explicit simulated decisions. Test at least 400 seeded small plans against an independent optimiser and reject at least six corrupted reports. Check every single departure for the offline example.
+3. On a single JS thread solve and verify a synthetic case of at least 600 papers, 1000 slots and 8000 eligible edges within 5 s and 512 MiB process peak RSS. Preserve timings and limitations.
+4. Offline CLI, bilingual interactive example, local JSON import, assignment and change downloads. Check subpath, reload, touch and desktop widths, keyboard, console, network, selected accessibility and broken input. Review and reproduce clean archive before acceptance. Verify deployed version separately.

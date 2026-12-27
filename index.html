@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Paper Relay · Review assignments</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>
+          <svg aria-hidden="true" viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <rect width="40" height="40" rx="10" fill="#192538" />
+            <path stroke="#c4f484" stroke-width="3" d="M9 12h21l-6 -6M31 28H10l6 6M10 28l20-16" />
+          </svg>
+          Paper Relay
+        </h1>
+        <button id="lang">简体中文</button>
+        <button id="demo"></button><button class="solid" id="open"></button
+        ><input type="file" accept=".json,application/json" id="file" hidden />
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <b id="source" class="kicker"></b>
+          <h2 id="title"></h2>
+          <p id="subtitle"></p>
+        </div>
+        <span id="status" role="status"></span>
+      </section>
+      <div id="error" role="alert" hidden></div>
+      <div class="layout">
+        <section class="card roster">
+          <h3 id="rosterTitle"></h3>
+          <p id="hint"></p>
+          <input type="search" id="who" autocomplete="off" />
+          <div id="buttons"></div>
+          <p id="foot"></p>
+        </section>
+        <div class="right">
+          <div class="stats" aria-live="polite" id="stats"></div>
+          <section class="map">
+            <h3 id="pathTitle"></h3>
+            <div id="legend"></div>
+            <div id="paths"></div>
+            <div id="explain"></div>
+          </section>
+          <div id="shortage" hidden></div>
+          <section class="card compare">
+            <h3 id="how"></h3>
+            <div id="matrix"></div>
+            <p id="impact"></p>
+          </section>
+        </div>
+      </div>
+      <section class="card sheets">
+        <div class="bar">
+          <h3 id="planTitle"></h3>
+          <button id="csv"></button><button id="input"></button><button class="solid" id="json"></button>
+        </div>
+        <p id="pin"></p>
+        <div class="bar">
+          <input type="search" id="find" autocomplete="off" /><select id="subset">
+            <option value="all"></option>
+            <option value="changes"></option>
+            <option value="open"></option></select
+          ><span id="matches" role="status"></span>
+        </div>
+        <div id="table"></div>
+      </section>
+      <details class="card">
+        <summary id="about"></summary>
+        <div id="guide"></div>
+      </details>
+      <footer><span id="privacy"></span><a href="./LICENSE" download>MIT License</a></footer>
+    </main>
+  </body>
+</html>
